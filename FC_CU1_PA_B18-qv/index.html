@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseDesk - Support That Scales With You</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/index.css">
+</head>
+<style>
+    .navbar-brand{
+        color: #0D9488
+    }
+    .navbar-expand-lg{
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1)
+    }
+    .navbar-collapse ul li a{
+        color: #555
+    }
+    .navbar-collapse ul li a:hover{
+        color: #0D9488
+    }
+    .get-started{
+        background-color: #0D9488;
+        color: #fff;
+    }
+    .get-started:hover{
+        color: #fff;
+        background-color: #0F766E;
+    }
+    .hero{
+        Background: linear-gradient(135deg, #14b8a6 0%, #0d9488 50%, #2dd4bf 100%);
+        Color: #fff;
+        height: 400px;
+    }
+    *{
+        color: #333;
+    }
+    .free-trial{
+        border: 0px;
+        color: #0D9488;
+    }
+    .section-heading{
+        color: #134E4A;
+    }
+    .section-subtitle{
+        color: #6B7280;
+    }
+    .partner-section{
+        background-color: #fff;
+    }
+    .feature-heading{
+        color: #134E4A;
+    }
+    .feature-subtitle{
+        color: #6B7280;
+    }
+    .features-section{
+         background-color: #F0FDFA;
+    }
+    .card{
+        background-color: #fff;
+        border: 1px solid #E5E7EB;
+    }
+    .icon {
+        font-size: 1rem;
+        background-color: #14B8A6 ;
+        color: white;
+        border-radius: 5px;
+        padding: 10px;
+    }
+    .card-title{
+        color: #134E4A ;
+    }
+    .card-text{
+        color: #6B7280;
+    }
+    .pricing-section{
+        background-color: #fff;
+    }
+    #pricing .card{
+        background-color: #F9FAFB;
+    }
+    .pricing-body{
+        background-color: #0D9488; 
+        color: #fff;
+        border-radius: 5px;
+    }
+    .pricing-text{
+        color: #fff !important; 
+    }
+    .price{
+        color: #0D9488;
+    }
+    .price-heading{
+        color: #134E4A;
+    }
+    #pricing p{
+        color: #6B7280; 
+    }
+    .primary-btn{
+        background-color: #fff;
+        color: #0D9488;
+        border: none;
+    }
+    .secondary-btn{
+        background-color: transparent;
+        color: #0D9488;
+        border: 2px solid #0D9488;
+    }
+    .secondary-btn:hover{
+        background-color: #0D9488;
+        color: #fff;
+    }
+    .contact-section{
+        background-color: #F9FAFB;
+    }
+    .checkmark{
+        color:#10B981 ;
+    }
+    #contact span{
+        color:#374151 ;
+    }
+    .contact-form{
+        background-color: #fff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        padding: 15px;
+        border-radius: 5px;
+    }
+    .form-control:hover {
+        border: 1px solid #D1D5DB;
+        border-color: #0D9488;
+        box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+        color: #374151;
+    }
+    .submit-btn{
+        background-color: #0D9488;
+        color: #fff;
+    }
+    .submit-btn:hover{
+        background-color: #0F766E;
+        color: #fff;
+    }
+    .footer-section{
+        background-color: #134E4A ;
+        color: #fff;
+    }
+    #getstarted h4 strong{
+        color: #2DD4BF;
+    }
+    #getstarted .footer-link a{
+        color: #99F6E4;
+        text-decoration: none;
+    }
+    #getstarted .footer-link a:hover{
+        color: #fff;
+    }
+    #getstarted .copyright{
+        color: #6B7280;
+    }
+</style>
+<body>
+    <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-white bg-white fixed-top">
+            <div class="container-fluid container-lg">
+                <a class="navbar-brand fw-bold" href="#home">PulseDesk</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="link collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link get-started rounded-2 text-white" href="#getstarted">Get Started</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+<br><br>
+    <!-- Hero Section -->
+        <section id="home" class="d-flex align-items-center text-center hero">
+            <div class="container-fluid container-lg position-relative">
+                <h1 class="text-white">Support That Scales With You</h1>
+                <p class="text-white">Delivery fast, personal customer support from one shared inbox. Happier customer, calmer teams.</p>
+                <button class="free-trial bg-white rounded-2 fw-bold p-3 pt-2 pb-2">Start Free Trial</button>
+            </div>
+        </section>
+
+    <!-- Partners Section -->
+        <section id="" class="py-4 bg-white">
+            <div class="container-fluid container-lg">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading fw-bold mb-4">Trusted By Growing Teams</h2>
+                    <p class="section-subtitle">Helping support teams delight customer everywhere</p>
+                </div>
+                <div class="container row-cols-6 text-center">
+                    <img src="./assets/images/nimbus-logo.png" alt="">
+                    <img src="./assets/images/vertex-logo.png" alt="">
+                    <img src="./assets/images/quanta-logo.png" alt="">
+                    <img src="./assets/images/lumora-logo.png" alt="">
+                    <img src="./assets/images/orbital-logo.png" alt="">
+                </div>
+        </section>
+    <!-- Features Section -->
+        <section id="features" class="py-5">
+            <div class="p-5 features-section vh-100">
+            <div class="container-fluid container-lg">
+                <div class="text-center mb-5">
+                    <h2 class="feature-heading fw-bold mb-4">Built For Better Support</h2>
+                    <p class="feature-subtitle">Everything your team needs to resolve tickets faster</p>
+                </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-left p-4">
+                            <div class="passion-icon mb-3">
+                                <i class="icon bi-inbox"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Shared Inbox</h5>
+                            <p class="card-text">Bring every email, chat, and message into one collaborative inbox so nothing slips through the cracks.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-left p-4">
+                            <div class="passion-icon mb-3">
+                                <i class="icon bi-lightning-charge"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Automation Rules</h5>
+                            <p class="card-text">Auto-assign, tag, and route incoming tickets with simple rules that save your team hours every week.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-left p-4">
+                            <div class="passion-icon mb-3">
+                                <i class="icon bi-chat-dots"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Live Chat</h5>
+                            <p class="card-text">Answer customers in real time with a lightweight chat widget that drops onto any page in minutes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-left p-4">
+                            <div class="passion-icon mb-3">
+                                <i class="icon bi-bar-chart"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Insightful Reports</h5>
+                            <p class="card-text">Track response times, resolution rates, and satisfaction to keep improving the support you deliver.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-left p-4">
+                            <div class="passion-icon mb-3">
+                                <i class="icon bi-people"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Team Collaboration</h5>
+                            <p class="card-text">Leave private notes, mention teammates, and avoid double replies with built-in collision detection.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-left p-4">
+                            <div class="passion-icon mb-3">
+                                <i class="icon bi-shield-lock"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Secure By Default</h5>
+                            <p class="card-text">Protect customer data with role-based access, audit logs, and encryption on every conversation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+    <!-- Pricing Section -->
+        <section id="pricing" class="py-5">
+            <div class="pt-4 pricing-section container-fluid container-lg">
+            <div class="text-center mb-5">
+                <h2 class="price-heading fw-bold mb-4">Plans For Every Team</h2>
+                <p class="">Choose the plan that fits your needs</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="passion-icon mb-3">
+                            </div>
+                            <h5 class="card-title fw-bold">Stater</h5>
+                            <h1 class="price">$12<span class="fs-6 text-muted">/month</span></h1>
+                            <p class="card-text pt-4">Up to 3 agents</p>
+                            <hr>
+                            <p class="card-text">Shared inbox</p>
+                            <hr>
+                            <p class="card-text">Email support</p>
+                            <hr>
+                            <p class="card-text">Basic reports</p>
+                            <hr>
+                            <button class="rounded-2 col-12 p-2 secondary-btn">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="pricing-body text-center p-4">
+                            <div class="passion-icon mb-3"></div>
+                            <h5 class="pricing-title fw-bold">Growth</h5>
+                            <h1>$39<span class="pricing-text fs-6 text-muted">/month</span></h1>
+                            <p class="pricing-text pt-4">Up to 15 agents</p>
+                            <hr>
+                            <p class="pricing-text">Automation rules</p>
+                            <hr>
+                            <p class="pricing-text">Live chat widget</p>
+                            <hr>
+                            <p class="pricing-text">Advanced reports</p>
+                            <hr>
+                            <button class="rounded-2 col-12 p-2 primary-btn">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="passion-icon mb-3">
+                            </div>
+                            <h5 class="card-title fw-bold">Stater</h5>
+                            <h1 class="price">$89<span class="fs-6 text-muted">/month</span></h1>
+                            <p class="card-text pt-4">Unlimited agents</p>
+                            <hr>
+                            <p class="card-text">Custom workflows</p>
+                            <hr>
+                            <p class="card-text">24/7 priority support</p>
+                            <hr>
+                            <p class="card-text">API access</p>
+                            <hr>
+                            <button class="rounded-2 col-12 p-2 secondary-btn">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            </div>
+        </section>
+    <!-- Contact Form Section -->
+        <section id="contact" class="py-5 bg-light">
+            <div class="p-5">
+            <div class="contect-section container-fluid container-lg">
+                <div class="row">
+                   
+                    <div class="col-lg-6 mb-4">
+                        <h2 class="fw-bold mb-4">Talk To Our Team</h2>
+                        <p class="lead mb-4">See how PulseDesk can transform your customer support. Fill out the form and our team will get back to you within 24 hours.</p>
+
+                        <div class="contact-info">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi-check-circle-fill checkmark"></i>
+                                <span>Personalized product walkthrough</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi-check-circle-fill checkmark"></i>
+                                <span>Migration help from your current tool</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi-check-circle-fill checkmark"></i>
+                                <span>No credit card required</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <form class="contact-form">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Jane Doe" required />
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="jane@company.com" required />
+                            </div>
+                            <div class="mb-3">
+                                <label for="company-name" class="form-label">Company Name</label>
+                                <input type="text" class="form-control" id="company-name" name="company-name" placeholder="Your Company" required />
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us about your support needs..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn submit-btn col-12">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+        <section id="getstarted">
+        <footer class="footer-section text-center py-3">
+            <h4><strong>PulseDesk</strong></h4>
+            <p class="text-white">Helping teams support better since 2024</p>
+            <div class="footer-link d-flex justify-content-center gap-2">
+            <a href="">Privacy Policy</a>
+            <br>
+            <a href="">Privacy Policy</a>
+            <br>
+            <a href="">Privacy Policy</a>
+            </div>
+            <br>
+            <small class="copyright">&copy; 2024 PulseDesk. All rights reserved.</small>
+        </footer>
+        </section>
+</body>
+</html>
